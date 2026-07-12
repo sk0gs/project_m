@@ -142,7 +142,7 @@ class _MatchWizardScreenState extends State<MatchWizardScreen> {
       if (_isCustomDuration) {
         final val = int.tryParse(_customTimeController.text) ?? 0;
         if (val < 2) {
-          _showErrorSnackBar('Duration must be at least 6 minutes');
+          _showErrorSnackBar('Duration must be at least 2 minutes');
           return;
         }
         finalTime = val;
